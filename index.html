@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martina Alarcón Salvatierra</title>
+<meta name="description" content="Martina Alarcón Salvatierra, administradora pública. Investigación sobre capacidad estatal, cargas administrativas, género y desinformación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<script>
+  try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+/* Colores: para cambiar la paleta basta con editar estas líneas (claro, oscuro) */
+:root{
+  color-scheme:light dark;
+  --fondo:light-dark(#ffffff,#1c0b1a);
+  --texto:light-dark(#2b1228,#f6e9f2);
+  --suave:light-dark(#6d5269,#c3a9bd);
+  --linea:light-dark(#e3d6e0,#46283f);
+  --acento:light-dark(#b3321a,#ff8f70);
+  --banda:light-dark(#4a1942,#36102f);
+  --rosa:#f2a9c4; --coral:#ff7a59; --crema:#ffe9d6;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.55 "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.ancho{max-width:1120px;margin:auto;padding-inline:max(5vw,18px)}
+@media(min-width:1245px){.ancho{padding-inline:0}}
+
+header{background:var(--banda);color:#fff}
+.portada{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:48px}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.05;letter-spacing:-.025em;margin:0 0 20px;text-wrap:balance}
+.portada p{margin:0 0 6px;max-width:36em}
+.portada .idea{margin:18px 0 22px;color:#f3dcea}
+.enlaces{display:flex;flex-wrap:wrap;gap:10px}
+.enlaces a,#tema{display:inline-flex;align-items:center;min-height:44px;padding:0 17px;border:1px solid #ffffff66;border-radius:30px;background:none;color:#fff;font:inherit;font-size:15px;text-decoration:none;cursor:pointer}
+.enlaces a:hover,#tema:hover{background:#ffffff1f}
+.enlaces a.principal{background:var(--crema);border-color:var(--crema);color:#4a1942;font-weight:700}
+svg{display:block;width:100%;max-width:470px;margin:auto}
+svg text{font:700 19px "Schibsted Grotesk",Arial,sans-serif;fill:#fff;text-anchor:middle}
+
+.proyecto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 40px;padding-block:44px 34px}
+h2{font-size:26px;line-height:1.15;letter-spacing:-.015em;margin:0}
+.proyecto p{margin:0;font-size:20px;line-height:1.5}
+
+.buscar{width:100%;height:50px;padding:0 20px;border:1px solid var(--linea);border-radius:30px;background:var(--fondo);color:var(--texto);font:inherit}
+.buscar::placeholder{color:var(--suave);opacity:1}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.filtros button{min-height:44px;padding:0 17px;border:1px solid var(--linea);border-radius:30px;background:none;color:var(--texto);font:inherit;font-size:15px;cursor:pointer}
+.filtros button:hover{border-color:var(--acento)}
+.filtros button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:light-dark(#fff,#2b1228)}
+#estado{min-height:24px;margin:0;font-size:14px;color:var(--suave)}
+
+main section.lista{padding-top:30px}
+.lista h2{padding-bottom:12px;border-bottom:2px solid var(--texto)}
+ul{list-style:none;margin:0;padding:0}
+.lista li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:4px 24px;padding:17px 0;border-bottom:1px solid var(--linea)}
+.lista time,.lista .rotulo{color:var(--acento);font-weight:700}
+.lista h3{margin:0;font-size:18px;line-height:1.35}
+.lista p{margin:4px 0 0;color:var(--suave);max-width:68ch}
+.lista li>a{align-self:start;white-space:nowrap;font-weight:500;padding-block:2px}
+[hidden]{display:none!important}
+
+footer{margin-top:64px;background:var(--banda);color:#fff}
+footer .ancho{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;padding-block:34px}
+footer p{margin:0}
+@media(max-width:760px){
+  .portada{grid-template-columns:minmax(0,1fr);padding-block:34px;gap:26px}
+  svg{max-width:330px}
+  .proyecto{grid-template-columns:minmax(0,1fr)}
+  .lista li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.buscar,.filtros,#estado,#tema,svg{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="ancho portada">
+    <div>
+      <h1>Martina Alarcón Salvatierra</h1>
+      <p>Administradora Pública y Licenciada en Ciencia Política y Administración Pública, Universidad de Talca</p>
+      <p>Admitida al Doctorado en Políticas Públicas, Universidad Mayor (ingreso 2027)</p>
+      <p>Gestión de proyectos de investigación, Dirección de Investigación, Universidad de Talca</p>
+      <p class="idea">Investigo fenómenos sociales complejos, como la desinformación y las desigualdades de género, desde un enfoque sistémico e interseccional.</p>
+      <nav class="enlaces" aria-label="Perfiles y contacto">
+        <!-- Cuando exista la versión pública del CV, guardarla como cv.pdf y quitar las marcas de comentario:
+        <a class="principal" href="cv.pdf">Descargar CV</a> -->
+        <a href="https://scholar.google.com/citations?user=aVRHvxoAAAAJ&hl=es">Google Scholar</a>
+        <a href="https://orcid.org/0009-0007-6695-9045">ORCID</a>
+        <a href="https://www.linkedin.com/in/martina-alarc%C3%B3n-a8a8b22a4/">LinkedIn</a>
+        <button id="tema" type="button">Cambiar a oscuro</button>
+      </nav>
+    </div>
+    <svg viewBox="0 0 470 430" role="img" aria-label="Tres círculos de puntos que se cruzan: Estado, género y complejidad">
+      <g id="puntos"></g>
+      <text x="235" y="24">Estado</text>
+      <text x="82" y="422">Género</text>
+      <text x="382" y="422">Complejidad</text>
+    </svg>
+  </div>
+</header>
+
+<main class="ancho">
+  <section class="proyecto">
+    <h2>Proyecto doctoral</h2>
+    <p>Estudio cómo la capacidad del Estado se traduce en cargas administrativas y en el acceso de las mujeres a programas públicos de género.</p>
+  </section>
+
+  <input class="buscar" id="buscar" type="search" placeholder="Buscar por título, año, institución…" aria-label="Buscar en la página">
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por sección"></div>
+  <p id="estado" aria-live="polite"></p>
+
+  <!-- Para agregar una entrada, copia un bloque <li>…</li> y cambia el texto -->
+  <section class="lista" data-nombre="Publicaciones">
+    <h2>Publicaciones</h2>
+    <ul>
+      <li><time>2025</time><div><h3>El ecosistema de la corrupción municipal en Chile: dilemas éticos, políticos y judiciales</h3><p>Riquelme Miño, A. y Alarcón Salvatierra, M. <em>Revista Chilena de la Administración del Estado, 12</em>(12).</p></div><a href="https://doi.org/10.57211/revista.v12i12.202">Ver DOI</a></li>
+      <li><span class="rotulo">En preparación</span><div><h3>Artículo sobre intereses de política pública en redes sociales</h3><p>Alarcón Salvatierra, M. y Belmar, F.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="lista" data-nombre="Ponencias">
+    <h2>Ponencias y distinciones</h2>
+    <ul>
+      <li><time>2026</time><div><h3>Exclusión sistémica en mujeres adultas mayores: análisis jurídico comparado entre Chile y México</h3><p>Seminario de Sistemas Complejos, Centro de Ciencias de la Complejidad (C3). Virtual, México.</p></div></li>
+      <li><time>2026</time><div><h3>Cómo analizar fake news en tiempos de desinformación</h3><p>I Coloquio Datos con Relato, Universidad Católica del Maule. Talca.</p></div></li>
+      <li><time>2025</time><div><h3>Análisis crítico del discurso mediático sobre el trabajo sexual en Chile</h3><p>XV Congreso Chileno de Ciencia Política, Asociación Chilena de Ciencia Política. Talca.</p></div></li>
+      <li><time>2025</time><div><h3>Programa de Mejoramiento de la Gestión: ¿herramienta de modernización o burocracia adicional?</h3><p>XXXVII Congreso de la Federación Nacional de Estudiantes de Administración Pública. Valparaíso.</p></div></li>
+      <li><time>2025</time><div><h3>Reconocimiento al Mejor Ensayo</h3><p>III Congreso Estudiantil UNCAC, Alianza para la Anticorrupción, Universidad de Valparaíso.</p></div></li>
+      <li><time>2024</time><div><h3>El ecosistema de la corrupción municipal en Chile: dilemas éticos, políticos y judiciales</h3><p>Seminario La Gobernanza en el Sistema Político Chileno, Universidad de Talca, y III Congreso Estudiantil UNCAC, Universidad de Valparaíso.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="lista" data-nombre="Experiencia">
+    <h2>Experiencia</h2>
+    <ul>
+      <li><time>2026</time><div><h3>Profesional de gestión de proyectos de investigación</h3><p>Dirección de Investigación, Universidad de Talca. Planificación de adquisiciones, asesoría en compras públicas y seguimiento mediante dashboards de elaboración propia.</p></div></li>
+      <li><time>2026</time><div><h3>Profesional de apoyo, Unidad de Compras Estratégicas</h3><p>Universidad de Talca. Análisis de requerimientos, capacitación institucional y auditoría de tratos directos.</p></div></li>
+      <li><time>2025–2026</time><div><h3>Práctica profesional, Asociación Chilena de Ciencia Política</h3><p>Coordinación general del XV Congreso Chileno de Ciencia Política y programa de difusión entre estudiantes de pregrado.</p></div></li>
+      <li><time>2025–2026</time><div><h3>Secretaria de la Comisión de Administración, Revista Estudiantil de Antropologías y Arqueologías</h3><p>Pontificia Universidad Católica de Chile. Procesos editoriales, revisión de artículos y publicación del volumen 1.</p></div></li>
+      <li><time>2024</time><div><h3>Pasante, Centro de Análisis Político</h3><p>Universidad de Talca. Archivo de prensa, columnas, moderación y redes sociales.</p></div></li>
+      <li><time>2021–2022</time><div><h3>Pasante y Secretaria General, Centro de Escritura y Pensamiento Menalkenun Kimlu</h3><p>Universidad de Talca. Talleres de educación cívica, cabildos, seminarios y divulgación de filosofía política.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="lista" data-nombre="Docencia">
+    <h2>Docencia</h2>
+    <ul>
+      <li><time>2025</time><div><h3>Evaluación de Políticas, Programas y Proyectos</h3><p>Ayudante, Universidad de Talca. Cátedra del Dr. Fabián Belmar.</p></div></li>
+      <li><time>2025</time><div><h3>Introducción a la Ciencia de la Administración Pública</h3><p>Ayudante ad honorem, Universidad de Talca. Cátedra del Dr. Fabián Belmar.</p></div></li>
+      <li><time>2023</time><div><h3>Administración y Gestión del Estado</h3><p>Tutora par, CIMA, Unidad de Acompañamiento Estudiantil, Universidad de Talca.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="lista" data-nombre="Formación">
+    <h2>Formación</h2>
+    <ul>
+      <li><time>2027</time><div><h3>Doctorado en Políticas Públicas</h3><p>Universidad Mayor. Admitida, ingreso en 2027.</p></div></li>
+      <li><time>2021–2026</time><div><h3>Administradora Pública y Licenciada en Ciencia Política y Administración Pública</h3><p>Universidad de Talca. Aprobada con distinción máxima.</p></div></li>
+      <li><time>2026</time><div><h3>Etnografía Digital</h3><p>Escuela de Verano en Métodos Avanzados de Investigación, Universidad Diego Portales.</p></div></li>
+      <li><time>2026</time><div><h3>Ciclo de seminarios en Sistemas Complejos</h3><p>ComplexityLab, Universidad Nacional Autónoma de México.</p></div></li>
+      <li><time>2026</time><div><h3>Competencias en Compras Públicas, nivel avanzado, y Trato Directo</h3><p>Certificaciones de ChileCompra.</p></div></li>
+      <li><time>2025</time><div><h3>Técnicas Longitudinales para el Estudio de Fenómenos Sociales</h3><p>Escuela de Invierno ELSOC-COES.</p></div></li>
+      <li><time>2025</time><div><h3>Grandes Pensadores: libertad individual y social</h3><p>Escuela de Verano, Centro de Estudios Públicos.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="lista" data-nombre="Herramientas">
+    <h2>Herramientas e idiomas</h2>
+    <ul>
+      <li><span class="rotulo">Análisis</span><div><h3>SPSS, Voyant Tools, Jamovi, Atlas.ti, Power BI y Looker Studio</h3></div></li>
+      <li><span class="rotulo">Programación</span><div><h3>R (intermedio) y Python (básico)</h3></div></li>
+      <li><span class="rotulo">Escritura</span><div><h3>Zotero, Mendeley, Research Rabbit y LaTeX</h3></div></li>
+      <li><span class="rotulo">Idiomas</span><div><h3>Español, inglés C1 y alemán A1</h3></div></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="ancho">
+    <p><strong>Contacto</strong><br>martina.alarcon [at] utalca [dot] com</p>
+    <p>Talca, Chile</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Dibujo: tres círculos de puntos; el punto crece y cambia de color donde se cruzan
+  const circulos = [[235,160],[165,275],[305,275]], radio = 122, colores = ['#f2a9c4','#ff7a59','#ffe9d6'];
+  let dibujo = '';
+  for (let y = 38; y < 400; y += 14) for (let x = 39; x < 440; x += 14) {
+    const n = circulos.filter(c => Math.hypot(x - c[0], y - c[1]) < radio).length;
+    if (n) dibujo += `<circle cx="${x}" cy="${y}" r="${[2.6,4.3,6.2][n-1]}" fill="${colores[n-1]}"/>`;
+  }
+  document.getElementById('puntos').innerHTML = dibujo;
+
+  // Tema claro / oscuro
+  const raiz = document.documentElement, tema = document.getElementById('tema');
+  const oscuro = () => raiz.dataset.theme ? raiz.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches;
+  const rotular = () => tema.textContent = oscuro() ? 'Cambiar a claro' : 'Cambiar a oscuro';
+  tema.onclick = () => {
+    raiz.dataset.theme = oscuro() ? 'light' : 'dark';
+    try { localStorage.setItem('tema', raiz.dataset.theme); } catch (e) {}
+    rotular();
+  };
+  rotular();
+
+  // Buscador (ignora tildes) y filtros
+  const limpiar = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const listas = [...document.querySelectorAll('.lista')], caja = document.getElementById('filtros');
+  const buscar = document.getElementById('buscar'), estado = document.getElementById('estado');
+  let activa = 'Todo';
+  for (const nombre of ['Todo', ...listas.map(l => l.dataset.nombre)]) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = nombre;
+    b.onclick = () => { activa = nombre; filtrar(); };
+    caja.append(b);
+  }
+  function filtrar() {
+    const q = limpiar(buscar.value.trim());
+    let total = 0;
+    for (const l of listas) {
+      let visibles = 0;
+      for (const li of l.querySelectorAll('li')) {
+        li.hidden = !limpiar(li.textContent).includes(q);
+        if (!li.hidden) visibles++;
+      }
+      l.hidden = !visibles || (activa !== 'Todo' && activa !== l.dataset.nombre);
+      if (!l.hidden) total += visibles;
+    }
+    for (const b of caja.children) b.setAttribute('aria-pressed', b.textContent === activa);
+    estado.textContent = !q ? '' : total ? `${total} ${total === 1 ? 'resultado' : 'resultados'}` : 'Sin resultados. Prueba con otra palabra o elige «Todo».';
+  }
+  buscar.oninput = filtrar;
+  filtrar();
+}
+</script>
+</body>
+</html>
